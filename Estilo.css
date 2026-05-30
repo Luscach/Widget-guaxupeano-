@@ -1,0 +1,44 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: transparent;
+}
+
+#tabela-container {
+    width: 350px;
+    background: rgba(20, 20, 20, 0.9);
+    border: 2px solid #d4af37;
+    border-radius: 15px;
+    padding: 15px;
+    color: white;
+}
+
+h2 {
+    text-align: center;
+    margin-top: 0;
+    color: #d4af37;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background: #d4af37;
+    color: black;
+    padding: 8px;
+}
+
+td {
+    padding: 8px;
+    text-align: center;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+tr:nth-child(even) {
+    background: rgba(255,255,255,0.05);
+}
+
+
+
